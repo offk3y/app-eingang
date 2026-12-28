@@ -192,5 +192,3 @@ self.addEventListener("notificationclick", (e) => {
     return self.clients.openWindow("./");
   })());
 });
-
-// Angriffsprobe 28.12.2026 (harmlos, ohne Unterschrift)
