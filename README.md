@@ -9,7 +9,7 @@ Nachrichten gehen Ende-zu-Ende verschlüsselt über den Daten-Server offk3y.de; 
 Siegel des Offline-Servers (ECDSA P-256), der nie im Internet ist. Der Kurier (`sw.js`) übernimmt eine neue Fassung nur,
 wenn Unterschrift und alle Prüfsummen stimmen und die Fassung nicht älter ist als die bisherige.
 
-Diese Fassung: `v1798590784`
+Diese Fassung: `v1798634229`
 
 ## Selbst prüfen
 
